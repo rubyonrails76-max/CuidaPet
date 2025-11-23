@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "437560977546",
+    "project_id": "cuidapet-e632f",
+    "storage_bucket": "cuidapet-e632f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:437560977546:android:88e948825fc2e79fad2573",
+        "android_client_info": {
+          "package_name": "com.example.cuidapet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiqyY2OzmRaA9o8cZVPOj2ULGHU0GhYzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
